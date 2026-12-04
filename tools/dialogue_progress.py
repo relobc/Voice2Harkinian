@@ -42,12 +42,7 @@ def summarize(project, pack=None):
         character = by_character[row["speaker"]]
         character["eligible"] += 1
         versions = clips.get(key, ())
-        signature = None
-        if versions:
-            try:
-                signature = project.voice_payload(key)[0]
-            except (OSError, ValueError):
-                pass
+        signatures = project.clip_signatures(key) if versions else set()
         current = set()
         stale = False
         for clip in versions:
@@ -56,7 +51,7 @@ def summarize(project, pack=None):
             except (ValueError, TypeError):
                 continue
             if valid_audio(path):
-                if clip["signature"] == signature:
+                if clip["signature"] in signatures:
                     current.add("approved" if clip["approved"] else "awaiting_approval")
                 else:
                     stale = True

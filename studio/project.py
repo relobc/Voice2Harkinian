@@ -77,6 +77,18 @@ def eligible(row):
                 and row["text"].strip() and (row["reviewed"] or row["confidence"] == "exact_text"))
 
 
+def recording_signature(row):
+    """Bind an imported performance to its speaker, voice text and playback key."""
+    if not eligible(row):
+        raise ValueError("Assign a speaker and mark the page Spoken first.")
+    key = (row["message_id"], row["page_offset"])
+    if row["filename"] != expected_filename(*key):
+        raise ValueError("Unexpected dialogue WAV filename.")
+    fields = ("message_id", "page_offset", "speaker", "text", "filename")
+    data = json.dumps([row[field] for field in fields], ensure_ascii=False).encode("utf-8")
+    return "recording:" + hashlib.sha256(data).hexdigest()
+
+
 def shared(row):
     try:
         actors = json.loads(row["actors"] or "[]")
@@ -305,12 +317,33 @@ class Project:
         signature = hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest()
         return signature, data
 
+    def clip_signatures(self, key):
+        signatures = set()
+        try:
+            signatures.add(recording_signature(self.page(key)))
+        except ValueError:
+            return signatures
+        try:
+            signatures.add(self.voice_payload(key)[0])
+        except (ValueError, OSError):
+            pass
+        return signatures
+
     def enqueue(self, keys, regenerate=False, skip_generated=False):
         count = 0
         skipped = []
         batch = uuid.uuid4().hex
         with self.db:
             for key in keys:
+                if not regenerate:
+                    try:
+                        manual = recording_signature(self.page(key))
+                    except ValueError:
+                        manual = None
+                    approved_recording = self.db.execute("""SELECT path FROM clips WHERE message_id=?
+                        AND page_offset=? AND signature=? AND approved=1""", (*key, manual))
+                    if any((self.folder / r[0]).is_file() for r in approved_recording):
+                        continue
                 try:
                     signature, data = self.voice_payload(key)
                 except (ValueError, OSError) as error:

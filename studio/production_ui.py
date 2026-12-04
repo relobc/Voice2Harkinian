@@ -87,6 +87,17 @@ class ProductionTab:
                            ("Review flags", self.flags), ("Approve passing clips", self.approve_clips),
                            ("Export selected", self.export_selected),
                            ("Export all approved clips", app.export_audio)))
+        row = ttk.Frame(parent)
+        row.pack(fill="x", pady=4)
+        self.buttons(row, (("Export intro pack ZIP", lambda: self.app.export_pack(
+            speakers={"Tatl", "Tael", "Skull Kid"}, name="Dawn of the First Day - Intro Pack")),
+                           ("Export selected characters ZIP", self.export_selected_pack)))
+
+    def export_selected_pack(self):
+        names = set(self.cast.selection())
+        if not names:
+            raise ValueError("Select characters first.")
+        self.app.export_pack(speakers=names)
 
     def research_card(self):
         if not self.name:

@@ -22,6 +22,7 @@ from gallery import Gallery
 from character_assets import wav_duration
 import voice_cast
 from production_ui import ProductionTab
+from voice_packs import import_recording, write_pack
 from reference_lab import open_reference_lab
 
 TITLE = "Voice 2 Harkinian Studio"
@@ -202,7 +203,8 @@ class Studio(tk.Tk):
         self.versions = self.table(inspector, ("Version", "Seconds", "Status / error"), (66, 72, 178), height=4)
         actions = ttk.Frame(inspector)
         actions.pack(fill="x", pady=5)
-        for label, action in (("Play", self.play_version), ("Approve", self.approve_version),
+        for label, action in (("Play", self.play_version), ("Import WAV", self.import_recorded_wav),
+                              ("Export selected pages ZIP", self.export_page_pack), ("Approve", self.approve_version),
                               ("Regenerate", lambda: self.queue_selected(True))):
             self.button(actions, label, action).pack(side="left", padx=(0, 3))
 
@@ -346,12 +348,9 @@ class Studio(tk.Tk):
         for clip in rows:
             key = (clip["message_id"], clip["page_offset"])
             if key not in signatures:
-                try:
-                    signatures[key] = self.project.voice_payload(key)[0]
-                except (ValueError, OSError):
-                    signatures[key] = None
+                signatures[key] = self.project.clip_signatures(key)
             exists = version_path(self.project, clip["path"]).is_file()
-            if exists and clip["signature"] == signatures[key]:
+            if exists and clip["signature"] in signatures[key]:
                 new_state = "Approved" if clip["approved"] else "Generated"
                 if new_state == "Approved" or states.get(key) != "Approved":
                     states[key] = new_state
@@ -509,13 +508,10 @@ class Studio(tk.Tk):
         selected = self.versions.selection()
         self.versions.delete(*self.versions.get_children())
         key = keys[0]
-        try:
-            latest = self.project.voice_payload(key)[0]
-        except (OSError, ValueError):
-            latest = None
+        latest = self.project.clip_signatures(key)
         for clip in self.project.db.execute("SELECT * FROM clips WHERE message_id=? AND page_offset=? ORDER BY id DESC", key):
             status = "Approved" if clip["approved"] else "Awaiting approval"
-            if clip["signature"] != latest:
+            if clip["signature"] not in latest:
                 status = "Outdated"
             if not version_path(self.project, clip["path"]).is_file():
                 status = "Missing file"
@@ -858,6 +854,32 @@ class Studio(tk.Tk):
             with self.project.db:
                 self.project.db.execute("UPDATE jobs SET state='cancelled' WHERE state IN ('queued','running')")
             self.status.set("Jobs cancelled. An active model call may take time to return.")
+
+    def import_recorded_wav(self):
+        keys = self.keys()
+        if len(keys) != 1:
+            raise ValueError("Select exactly one dialogue page before importing a WAV.")
+        path = filedialog.askopenfilename(parent=self, filetypes=[("PCM WAV", "*.wav")])
+        if path:
+            clip = import_recording(self.project, keys[0], Path(path))
+            self.refresh()
+            if self.versions.exists(str(clip)):
+                self.versions.selection_set(str(clip))
+            self.status.set("Imported a new audio version. Play it, then approve it when ready.")
+
+    def export_pack(self, speakers=None, keys=None, name="Voice Pack"):
+        path = filedialog.asksaveasfilename(parent=self, defaultextension=".zip",
+                                           initialfile=name + ".zip", filetypes=[("Voice pack ZIP", "*.zip")])
+        if path:
+            count, skipped = write_pack(self.project, Path(path), speakers=speakers, keys=keys)
+            detail = f" {len(skipped)} invalid or outdated approvals skipped." if skipped else ""
+            self.status.set(f"Exported {count} approved lines to {path}.{detail}")
+
+    def export_page_pack(self):
+        keys = self.keys()
+        if not keys:
+            raise ValueError("Select one or more dialogue pages first.")
+        self.export_pack(keys=set(keys))
 
     def export_audio(self, speakers=None):
         initial = self.project.setting("audio_directory")

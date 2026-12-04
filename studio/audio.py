@@ -330,7 +330,7 @@ def approve(project, clip_id):
     if clip is None:
         raise ValueError("Select a generated clip.")
     key = (clip["message_id"], clip["page_offset"])
-    if project.voice_payload(key)[0] != clip["signature"]:
+    if clip["signature"] not in project.clip_signatures(key):
         raise ValueError("This audio is outdated. Generate a current version before approving.")
     validate(version_path(project, clip["path"]))
     with project.db:
@@ -344,10 +344,10 @@ def bulk_approval_candidates(project, keys):
     skipped = {}
     for key in dict.fromkeys(keys):
         try:
-            signature, _ = project.voice_payload(key)
-            current = project.db.execute("""SELECT * FROM clips
-                WHERE message_id=? AND page_offset=? AND signature=?
-                ORDER BY approved DESC,id DESC LIMIT 1""", (*key, signature)).fetchone()
+            signatures = project.clip_signatures(key)
+            current = next((clip for clip in project.db.execute("""SELECT * FROM clips
+                WHERE message_id=? AND page_offset=? ORDER BY approved DESC,id DESC""", key)
+                if clip["signature"] in signatures), None)
             if current is None:
                 raise ValueError("Missing or outdated audio")
             if current["approved"]:
@@ -382,29 +382,42 @@ def approve_bulk(project, candidates):
     return len(candidates)
 
 
+def approved_files(project, speakers=None, keys=None):
+    collisions = {tuple(row) for row in project.db.execute("""SELECT message_id,page_offset FROM clips
+        WHERE approved=1 GROUP BY message_id,page_offset HAVING count(*)>1""")}
+    for clip in project.db.execute("SELECT * FROM clips WHERE approved=1").fetchall():
+        key = (clip["message_id"], clip["page_offset"])
+        try:
+            row = project.page(key)
+            if keys is not None and key not in keys:
+                continue
+            if speakers is not None and (row is None or row["speaker"] not in speakers):
+                continue
+            if clip["signature"] not in project.clip_signatures(key):
+                raise ValueError("Outdated version")
+            filename = expected_filename(*key)
+            if row["filename"] != filename:
+                raise ValueError("Unexpected filename")
+            path = version_path(project, clip["path"])
+            validate(path)
+            if key in collisions:
+                raise ValueError("Conflicting approved versions for the same playback filename")
+            yield filename, path, ""
+        except (OSError, ValueError, EOFError, wave.Error) as error:
+            yield "", None, f"{key[0]}/{key[1]}: {error}"
+
+
 def export(project, directory, replace=False, speakers=None):
     directory = Path(directory).resolve()
     if not directory.is_dir():
         raise ValueError("Select the existing player's audio folder.")
     count = 0
     reports = []
-    collisions = {tuple(row) for row in project.db.execute("""SELECT message_id,page_offset FROM clips
-        WHERE approved=1 GROUP BY message_id,page_offset HAVING count(*)>1""")}
-    for clip in project.db.execute("SELECT * FROM clips WHERE approved=1").fetchall():
-        key = (clip["message_id"], clip["page_offset"])
+    for filename, path, report in approved_files(project, speakers):
+        if report:
+            reports.append(report)
+            continue
         try:
-            signature, payload = project.voice_payload(key)
-            if speakers is not None and payload["character"] not in speakers:
-                continue
-            if signature != clip["signature"]:
-                raise ValueError("Outdated version")
-            filename = expected_filename(*key)
-            if payload["filename"] != filename:
-                raise ValueError("Unexpected filename")
-            path = version_path(project, clip["path"])
-            validate(path)
-            if key in collisions:
-                raise ValueError("Conflicting approved versions for the same playback filename")
             dest = directory / filename
             if dest.is_symlink():
                 raise ValueError("Existing symbolic link kept")
@@ -428,7 +441,7 @@ def export(project, directory, replace=False, speakers=None):
                                    (str(directory), filename, hashlib.sha256(path.read_bytes()).hexdigest()))
             count += 1
         except (OSError, ValueError, EOFError, wave.Error) as error:
-            reports.append(f"{key[0]}/{key[1]}: {error}")
+            reports.append(f"{filename}: {error}")
     return count, reports
 
 

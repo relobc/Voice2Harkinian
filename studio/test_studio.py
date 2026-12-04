@@ -282,6 +282,31 @@ class Tests(unittest.TestCase):
         self.assertTrue(self.project.undo())
         self.assertEqual(db.execute("SELECT profile FROM characters WHERE name='Ada'").fetchone()[0], "Earlier")
 
+    def test_external_recording_and_selected_voice_pack(self):
+        from voice_packs import import_recording, write_pack
+        from zipfile import ZipFile
+
+        source = self.folder / "recording.wav"
+        wav(source)
+        key = ("0x073D", 185)
+        with self.assertRaises(ValueError):
+            import_recording(self.project, ("0x073F", 24), source)
+        first = import_recording(self.project, key, source)
+        self.assertEqual(self.project.db.execute("SELECT approved FROM clips WHERE id=?", (first,)).fetchone()[0], 0)
+        approve(self.project, first)
+        second = import_recording(self.project, key, source)
+        self.assertEqual(self.project.db.execute("SELECT id FROM clips WHERE approved=1").fetchone()[0], first)
+        self.assertNotEqual(first, second)
+        destination = self.folder / "pack.zip"
+        self.assertEqual(write_pack(self.project, destination, speakers={"Ada"}, keys={key}), (1, []))
+        with ZipFile(destination) as pack:
+            self.assertEqual(set(pack.namelist()), {"073D_185.wav", "INSTALL.txt"})
+            self.assertEqual(pack.read("073D_185.wav"), source.read_bytes())
+        self.assertEqual(self.project.db.execute("SELECT count(*) FROM exports").fetchone()[0], 0)
+        self.project.edit_pages([key], text="Changed text.")
+        with self.assertRaises(ValueError):
+            write_pack(self.project, self.folder / "stale.zip", keys={key})
+
     def test_import_edits_undo_and_reimport(self):
         first, second = ("0x073D", 111), ("0x073D", 185)
         self.assertFalse(eligible(self.project.page(first)))
