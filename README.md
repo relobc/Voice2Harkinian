@@ -6,6 +6,12 @@
 
 An unofficial voice-acting and accessibility project for The Legend of Zelda: Majora's Mask through 2 Ship 2 Harkinian (2S2H).
 
+## Download
+
+**Playing the mod?** Grab the Windows Player ZIP and `VoicePack-Demo.zip` from the [v0.1.0 Alpha release](https://github.com/relobc/Voice2Harkinian/releases/tag/v0.1.0-alpha). Extract the Player, open it, and choose **Install pack ZIP** to load the demo pack. No Python or Studio setup is required for playback.
+
+**Creating a voice pack?** [Voice2Harkinian Studio](studio/) is available in this repository. Follow the [Studio setup guide](studio/README.md) to import your local dialogue database and add human recordings, external TTS clips, or voices generated in Studio.
+
 ---
 
 ## Introduction
