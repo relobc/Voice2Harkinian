@@ -1,0 +1,193 @@
+filename,character,speaker,kind,title,note
+MM_Tatl_Hey.wav,Tatl,Tatl,Vocal reference,Hey,
+MM_Tatl_HeyFly.wav,Tatl,Tatl,Vocal reference,Hey Fly,Flight sound also audible.
+MM_Tatl_Listen1.wav,Tatl,Tatl,Vocal reference,Listen1,
+MM_Tatl_Listen2.wav,Tatl,Tatl,Vocal reference,Listen2,
+MM_Tatl_Listen3.wav,Tatl,Tatl,Vocal reference,Listen3,
+MM_Tatl_Listen4.wav,Tatl,Tatl,Vocal reference,Listen4,
+MM_Tatl_Listen5.wav,Tatl,Tatl,Vocal reference,Listen5,
+MM_Tatl_Out.wav,Tatl,,Sound effect,Out,
+MM_Tatl_In.wav,Tatl,,Sound effect,In,
+MM_Tatl_Bonk1.wav,Tatl,,Sound effect,Bonk1,
+MM_Tatl_Bonk2.wav,Tatl,,Sound effect,Bonk2,
+MM_Tatl_Raspberry.wav,Tatl,,Sound effect,Raspberry,
+MM_Tatl_Gleam.wav,Tatl,,Sound effect,Gleam,
+MM_Tatl_Shift.wav,Tatl,,Sound effect,Shift,
+MM_Tatl_Sad.wav,Tatl,,Sound effect,Sad,
+MM_Tatl_Alarm.wav,Tatl,,Sound effect,Alarm,
+MM_Tael_Fly.wav,Tael,,Sound effect,Fly,
+MM_Tael_Gleam.wav,Tael,,Sound effect,Gleam,
+MM_Tael_Shift.wav,Tael,,Sound effect,Shift,
+MM_Tael_Sad.wav,Tael,,Sound effect,Sad,
+MM_Tael_Alarm.wav,Tael,,Sound effect,Alarm,
+MM_HMS_Laugh_Echo.wav,Happy Mask Salesman,Happy Mask Salesman,Vocal reference,Laugh Echo,Echo present.
+MM_HMS_Laugh1.wav,Happy Mask Salesman,Happy Mask Salesman,Vocal reference,Laugh1,
+MM_HMS_Laugh2.wav,Happy Mask Salesman,Happy Mask Salesman,Vocal reference,Laugh2,
+MM_HMS_Laugh3.wav,Happy Mask Salesman,Happy Mask Salesman,Vocal reference,Laugh3,
+MM_HMS_Mmm.wav,Happy Mask Salesman,Happy Mask Salesman,Vocal reference,Mmm,
+MM_HMS_MmHmm.wav,Happy Mask Salesman,Happy Mask Salesman,Vocal reference,Mm Hmm,
+MM_SkullKid_OcarinaLaugh1.wav,Skull Kid,Skull Kid,Vocal reference,Ocarina Laugh1,
+MM_SkullKid_OcarinaLaugh2.wav,Skull Kid,Skull Kid,Vocal reference,Ocarina Laugh2,
+MM_SkullKid_OcarinaLaugh3.wav,Skull Kid,Skull Kid,Vocal reference,Ocarina Laugh3,
+MM_SkullKid_OcarinaLaugh4.wav,Skull Kid,Skull Kid,Vocal reference,Ocarina Laugh4,
+MM_SkullKid_OcarinaLaugh5.wav,Skull Kid,Skull Kid,Vocal reference,Ocarina Laugh5,
+MM_SkullKid_Laugh_Appear.wav,Skull Kid,Skull Kid,Vocal reference,Laugh Appear,
+MM_SkullKid_Laugh_Play.wav,Skull Kid,Skull Kid,Vocal reference,Laugh Play,
+MM_SkullKid_KickLink.wav,Skull Kid,,Sound effect,Kick Link,
+MM_SkullKid_Scared.wav,Skull Kid,Skull Kid,Vocal reference,Scared,
+MM_SkullKid_Scream_Echo.wav,Skull Kid,Skull Kid,Vocal reference,Scream Echo,
+MM_SkullKid_Step1.wav,Skull Kid,,Sound effect,Step1,
+MM_SkullKid_Step2.wav,Skull Kid,,Sound effect,Step2,
+MM_SkullKid_Step3.wav,Skull Kid,,Sound effect,Step3,
+MM_SkullKid_Step4.wav,Skull Kid,,Sound effect,Step4,
+MM_SkullKid_Hover_Start.wav,Skull Kid,,Sound effect,Hover Start,
+MM_SkullKid_Hover_Loop.wav,Skull Kid,,Sound effect,Hover Loop,
+MM_FourGiants_Oath.wav,Four Giants,,Review assignment,Oath,Group or shared source label; leave unassigned until reviewed.
+MM_FourGiants_Sing1.wav,Four Giants,,Review assignment,Sing1,Group or shared source label; leave unassigned until reviewed.
+MM_FourGiants_Sing2.wav,Four Giants,,Review assignment,Sing2,Group or shared source label; leave unassigned until reviewed.
+MM_FourGiants_Sing3.wav,Four Giants,,Review assignment,Sing3,Group or shared source label; leave unassigned until reviewed.
+MM_FourGiants_Shout1A.wav,Four Giants,,Review assignment,Shout1A,Group or shared source label; leave unassigned until reviewed.
+MM_FourGiants_Shout1B.wav,Four Giants,,Review assignment,Shout1B,Group or shared source label; leave unassigned until reviewed.
+MM_FourGiants_Shout1C.wav,Four Giants,,Review assignment,Shout1C,Group or shared source label; leave unassigned until reviewed.
+MM_FourGiants_Shout1D.wav,Four Giants,,Review assignment,Shout1D,Group or shared source label; leave unassigned until reviewed.
+MM_FourGiants_Shout2A.wav,Four Giants,,Review assignment,Shout2A,Group or shared source label; leave unassigned until reviewed.
+MM_FourGiants_Shout2B.wav,Four Giants,,Review assignment,Shout2B,Group or shared source label; leave unassigned until reviewed.
+MM_FourGiants_Shout2C.wav,Four Giants,,Review assignment,Shout2C,Group or shared source label; leave unassigned until reviewed.
+MM_FourGiants_Shout2D.wav,Four Giants,,Review assignment,Shout2D,Group or shared source label; leave unassigned until reviewed.
+MM_Tingle_Hoi.wav,Tingle,Tingle,Vocal reference,Hoi,
+MM_Tingle_Laugh.wav,Tingle,Tingle,Vocal reference,Laugh,
+MM_Tingle_Dance.wav,Tingle,,Sound effect,Dance,
+MM_Tingle_Magic.wav,Tingle,Tingle,Vocal reference,Magic,
+MM_Tingle_Fall.wav,Tingle,,Sound effect,Fall,
+MM_Tingle_Land.wav,Tingle,,Sound effect,Land,
+MM_Bomber_Hey.wav,Bomber,Bomber,Vocal reference,Hey,Shared Bomber label; individual identity unverified.
+MM_Bomber_Huh.wav,Bomber,Bomber,Vocal reference,Huh,Shared Bomber label; individual identity unverified.
+MM_Bomber_Heh.wav,Bomber,Bomber,Vocal reference,Heh,Shared Bomber label; individual identity unverified.
+MM_Bomber_Aww.wav,Bomber,Bomber,Vocal reference,Aww,Shared Bomber label; individual identity unverified.
+MM_Bomber_Caught.wav,Bomber,Bomber,Vocal reference,Caught,Shared Bomber label; individual identity unverified.
+MM_Bomber_Spit.wav,Jim,Jim,Action reference,Spit,Blowgun action; from the Bomber leader in the catalog.
+MM_Bomber_Spit_Snap.wav,Jim,,Sound effect,Spit Snap,Blowgun action; from the Bomber leader in the catalog.
+MM_Bomber_Step.wav,Bomber,,Sound effect,Step,
+MM_Bomber_Jump.wav,Bomber,,Sound effect,Jump,
+MM_Kotake_Breathe_In.wav,Kotake,Kotake,Vocal reference,Breathe In,
+MM_Kotake_Breathe_Out.wav,Kotake,Kotake,Vocal reference,Breathe Out,
+MM_Kotake_Eep.wav,Kotake,Kotake,Vocal reference,Eep,
+MM_Kotake_Greet.wav,Kotake,Kotake,Vocal reference,Greet,
+MM_Kotake_Chuckle.wav,Kotake,Kotake,Vocal reference,Chuckle,
+MM_Kotake_Hooey.wav,Kotake,Kotake,Vocal reference,Hooey,
+MM_Kotake_Shriek.wav,Kotake,Kotake,Vocal reference,Shriek,
+MM_Goron_Oh.wav,Goron,Goron,Vocal reference,Oh,Generic Goron label; individual identity unverified.
+MM_Goron_Ohh.wav,Goron,Goron,Vocal reference,Ohh,Generic Goron label; individual identity unverified.
+MM_Goron_Ohhh.wav,Goron,Goron,Vocal reference,Ohhh,Generic Goron label; individual identity unverified.
+MM_Goron_Shiver.wav,Goron,Goron,Vocal reference,Shiver,Generic Goron label; individual identity unverified.
+MM_Gorons_Cheer.wav,Goron,Goron,Vocal reference,Cheer,Generic Goron label; individual identity unverified.
+MM_Cremia_Ha.wav,Cremia,Cremia,Vocal reference,Ha,
+MM_Cremia_Ahh.wav,Cremia,Cremia,Vocal reference,Ahh,
+MM_Cremia_Laugh.wav,Cremia,Cremia,Vocal reference,Laugh,
+MM_Cremia_Whine.wav,Cremia,Cremia,Vocal reference,Whine,
+MM_Romani_Mmm.wav,Romani,Romani,Vocal reference,Mmm,
+MM_Romani_Laugh.wav,Romani,Romani,Vocal reference,Laugh,
+MM_Romani_Sigh.wav,Romani,Romani,Vocal reference,Sigh,
+MM_Romani_Yeah.wav,Romani,Romani,Vocal reference,Yeah,
+MM_Romani_Scream.wav,Romani,Romani,Vocal reference,Scream,
+MM_Mikau_Breathe1.wav,Mikau,Mikau,Vocal reference,Breathe1,
+MM_Mikau_Breathe2.wav,Mikau,Mikau,Vocal reference,Breathe2,
+MM_Mikau_Baby.wav,Mikau,Mikau,Vocal reference,Baby,
+MM_Mikau_Oww.wav,Mikau,Mikau,Vocal reference,Oww,Catalog reports reuse by other characters for this sound or related variants.
+MM_Mikau_Yay.wav,Mikau,Mikau,Vocal reference,Yay,Catalog reports reuse by other characters for this sound or related variants.
+MM_Postman_Yah.wav,Postman,Postman,Vocal reference,Yah,
+MM_Postman_Step.wav,Postman,,Sound effect,Step,
+MM_Postman_Deliver.wav,Postman,,Sound effect,Deliver,
+MM_GuruGuru_NaNaNa.wav,Guru-Guru,Guru-Guru,Vocal reference,Na Na Na,
+MM_MayorDotour.wav,Mayor Dotour,Mayor Dotour,Vocal reference,Voice cue,
+MM_Viscen.wav,Viscen,Viscen,Vocal reference,Voice cue,
+MM_Mutoh.wav,Mutoh,Mutoh,Vocal reference,Voice cue,
+MM_Apprentice_Arru.wav,Apprentice,Apprentice,Vocal reference,Arru,
+MM_Apprentice_Moan.wav,Apprentice,Apprentice,Vocal reference,Moan,
+MM_Honey_Laugh1.wav,Honey,Honey,Vocal reference,Laugh1,Catalog reports reuse by other characters for this sound or related variants.
+MM_Darling_Laugh1.wav,Darling,Darling,Vocal reference,Laugh1,
+MM_Honey_Laugh2.wav,Honey,Honey,Vocal reference,Laugh2,Catalog reports reuse by other characters for this sound or related variants.
+MM_Darling_Laugh2.wav,Darling,Darling,Vocal reference,Laugh2,
+MM_Honey_Mmm.wav,Honey,Honey,Vocal reference,Mmm,Catalog reports reuse by other characters for this sound or related variants.
+MM_Darling_Mmm.wav,Darling,Darling,Vocal reference,Mmm,
+MM_TreasureShop_Giggle.wav,Treasure Chest Shop Owner,Treasure Chest Shop Owner,Vocal reference,Giggle,
+MM_OldLady_Robbed.wav,Bomb Shop Lady,Bomb Shop Lady,Vocal reference,Robbed,
+MM_OldLady_Shout.wav,Bomb Shop Lady,Bomb Shop Lady,Vocal reference,Shout,
+MM_OldLady_Sigh.wav,Bomb Shop Lady,Bomb Shop Lady,Vocal reference,Sigh,
+MM_OldLady_Oh.wav,Bomb Shop Lady,Bomb Shop Lady,Vocal reference,Oh,
+MM_OldLady_Thankful_Laugh.wav,Bomb Shop Lady,Bomb Shop Lady,Vocal reference,Thankful Laugh,Catalog reports reuse by other characters for this sound or related variants.
+MM_OldLady_Thankful_Oooh.wav,Bomb Shop Lady,Bomb Shop Lady,Vocal reference,Thankful Oooh,Catalog reports reuse by other characters for this sound or related variants.
+MM_RosaSisters_Sigh1.wav,Rosa Sisters,Rosa Sisters,Vocal reference,Sigh1,
+MM_RosaSisters_Sigh2.wav,Rosa Sisters,Rosa Sisters,Vocal reference,Sigh2,
+MM_RosaSisters_Annoyed.wav,Rosa Sisters,Rosa Sisters,Vocal reference,Annoyed,
+MM_RosaSisters_Laugh1.wav,Rosa Sisters,Rosa Sisters,Vocal reference,Laugh1,
+MM_RosaSisters_Laugh2.wav,Rosa Sisters,Rosa Sisters,Vocal reference,Laugh2,
+MM_RosaSisters_Squee.wav,Rosa Sisters,Rosa Sisters,Vocal reference,Squee,
+MM_TwinJugglers_Laugh.wav,Twin Jugglers,,Review assignment,Laugh,Group or shared source label; leave unassigned until reviewed.
+MM_TwinJugglers_Mmm.wav,Twin Jugglers,,Review assignment,Mmm,Group or shared source label; leave unassigned until reviewed.
+MM_Banker_Pat.wav,Banker,,Sound effect,Pat,
+MM_Banker_Stamp.wav,Banker,,Sound effect,Stamp,
+MM_Astronomer_Uhh.wav,Shikashi,Shikashi,Vocal reference,Uhh,
+MM_Swordsman_Hm.wav,Swordsman,Swordsman,Vocal reference,Hm,
+MM_Kamaro_Hoohh.wav,Kamaro,Kamaro,Vocal reference,Hoohh,
+MM_Kamaro_Haahh.wav,Kamaro,Kamaro,Vocal reference,Haahh,
+MM_TinglesFather_Ehhh.wav,Tingle’s Father,,Review assignment,Ehhh,Group or shared source label; leave unassigned until reviewed.
+MM_TinglesFather_HehHeh.wav,Tingle’s Father,,Review assignment,Heh Heh,Group or shared source label; leave unassigned until reviewed.
+MM_TinglesFather_Groan.wav,Tingle’s Father,,Review assignment,Groan,Group or shared source label; leave unassigned until reviewed.
+MM_TinglesFather_Embarrassed.wav,Tingle’s Father,,Review assignment,Embarrassed,Group or shared source label; leave unassigned until reviewed.
+MM_TinglesFather_Impressed.wav,Tingle’s Father,,Review assignment,Impressed,Group or shared source label; leave unassigned until reviewed.
+MM_Monkey_Oop1.wav,Monkey,Monkey,Vocal reference,Oop1,
+MM_Monkey_Oop2.wav,Monkey,Monkey,Vocal reference,Oop2,
+MM_Monkey_Oop3.wav,Monkey,Monkey,Vocal reference,Oop3,
+MM_Monkey_Oop4.wav,Monkey,Monkey,Vocal reference,Oop4,
+MM_Monkey_Pat.wav,Monkey,,Sound effect,Pat,
+MM_Deku_Talk1.wav,Deku Scrub,Deku Scrub,Vocal reference,Talk1,
+MM_Deku_Talk2.wav,Deku Scrub,Deku Scrub,Vocal reference,Talk2,
+MM_Deku_Talk3.wav,Deku Scrub,Deku Scrub,Vocal reference,Talk3,
+MM_Deku_Talk4.wav,Deku Scrub,Deku Scrub,Vocal reference,Talk4,
+MM_Deku_Fly.wav,Deku Scrub,,Sound effect,Fly,
+MM_DekuKing_UhOh.wav,Deku King,Deku King,Vocal reference,Uh Oh,
+MM_DekuPrincess_Complain.wav,Deku Princess,Deku Princess,Vocal reference,Complain,
+MM_DekuGuard.wav,Deku Guard,Deku Guard,Vocal reference,Voice cue,
+MM_MagicBeanGuy1.wav,Magic Bean Salesman,Magic Bean Salesman,Vocal reference,Voice cue,
+MM_MagicBeanGuy2.wav,Magic Bean Salesman,Magic Bean Salesman,Vocal reference,Voice cue,
+MM_Gorman_Ehh.wav,Gorman Brothers,,Review assignment,Ehh,Group or shared source label; leave unassigned until reviewed.
+MM_MamamuYan_Hmm.wav,Mamamu Yan,Mamamu Yan,Vocal reference,Hmm,
+MM_MamamuYan_Uh.wav,Mamamu Yan,Mamamu Yan,Vocal reference,Uh,
+MM_MamamuYan_Hmph.wav,Mamamu Yan,Mamamu Yan,Vocal reference,Hmph,
+MM_MamamuYan_Annoyed.wav,Mamamu Yan,Mamamu Yan,Vocal reference,Annoyed,
+MM_MamamuYan_Huh.wav,Mamamu Yan,Mamamu Yan,Vocal reference,Huh,
+MM_CuccoChick.wav,Cucco Chick,,Sound effect,Voice cue,
+MM_Grog_Sigh.wav,Grog,Grog,Vocal reference,Sigh,
+MM_Grog_Heheh.wav,Grog,Grog,Vocal reference,Heheh,
+MM_SmithyZubora_Ah.wav,Zubora,Zubora,Vocal reference,Ah,
+MM_SmithyZubora_Shaddup.wav,Zubora,Zubora,Vocal reference,Shaddup,
+MM_SmithyGabora_Roar.wav,Gabora,Gabora,Vocal reference,Roar,
+MM_SmithyGabora_Urrr.wav,Gabora,Gabora,Vocal reference,Urrr,
+MM_BabyGoron_Cry1.wav,Goron Elder's son,Goron Elder's son,Vocal reference,Cry1,
+MM_BabyGoron_Cry2.wav,Goron Elder's son,Goron Elder's son,Vocal reference,Cry2,
+MM_BabyGoron_Cry3.wav,Goron Elder's son,Goron Elder's son,Vocal reference,Cry3,
+MM_BabyGoron_Sob.wav,Goron Elder's son,Goron Elder's son,Vocal reference,Sob,
+MM_BabyGoron_Huh1.wav,Goron Elder's son,Goron Elder's son,Vocal reference,Huh1,
+MM_BabyGoron_Huh2.wav,Goron Elder's son,Goron Elder's son,Vocal reference,Huh2,
+MM_BabyGoron_Huh3.wav,Goron Elder's son,Goron Elder's son,Vocal reference,Huh3,
+MM_BabyGoron_Giggle1.wav,Goron Elder's son,Goron Elder's son,Vocal reference,Giggle1,
+MM_BabyGoron_Giggle2.wav,Goron Elder's son,Goron Elder's son,Vocal reference,Giggle2,
+MM_BabyGoron_Giggle3.wav,Goron Elder's son,Goron Elder's son,Vocal reference,Giggle3,
+MM_BabyGoron_Doze.wav,Goron Elder's son,Goron Elder's son,Vocal reference,Doze,
+MM_Toto.wav,Toto,Toto,Vocal reference,Voice cue,
+MM_Japas_Hey.wav,Japas,Japas,Vocal reference,Hey,
+MM_Tijo_Haah.wav,Tijo,Tijo,Vocal reference,Haah,
+MM_Tijo_Hmm.wav,Tijo,Tijo,Vocal reference,Hmm,
+MM_Tijo_Grumble.wav,Tijo,Tijo,Vocal reference,Grumble,
+MM_BeaverBros_Little.wav,Little Brother Beaver,Little Brother Beaver,Vocal reference,Little,
+MM_BeaverBros_Big.wav,Big Brother Beaver,Big Brother Beaver,Vocal reference,Big,
+MM_Dampe.wav,Dampe,Dampe,Vocal reference,Voice cue,
+MM_Dampe_Scared.wav,Dampe,Dampe,Vocal reference,Scared,
+MM_Pamela_Scared.wav,Pamela,Pamela,Vocal reference,Scared,
+MM_PamelasGibdad_Moan.wav,Pamela's Father,Pamela's Father,Action reference,Moan,Gibdo form; keep separate from ordinary speech references.
+MM_PamelasGibdad_ChaseMoan1.wav,Pamela's Father,Pamela's Father,Action reference,Chase Moan1,Gibdo form; keep separate from ordinary speech references.
+MM_PamelasGibdad_ChaseMoan2.wav,Pamela's Father,Pamela's Father,Action reference,Chase Moan2,Gibdo form; keep separate from ordinary speech references.
+MM_PamelasGibdad_ChaseMoan3.wav,Pamela's Father,Pamela's Father,Action reference,Chase Moan3,Gibdo form; keep separate from ordinary speech references.
+MM_PamelasDad_Ooh.wav,Pamela's Father,Pamela's Father,Vocal reference,Ooh,
+MM_PamelasDad_Mmm.wav,Pamela's Father,Pamela's Father,Vocal reference,Mmm,
